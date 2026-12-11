@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these SM3 Boolean circuits, please cite this release."
+title: "SM3 Boolean Circuits: 102,975 Gates (18,440 ANDs) and AND-Depth 771"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/sm3-boolean-circuits"

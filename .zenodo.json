@@ -1,0 +1,20 @@
+{
+  "title": "SM3 Boolean Circuits: 102,975 Gates (18,440 ANDs) and AND-Depth 771",
+  "upload_type": "software",
+  "description": "<p>Six verified ISO/IEC 10118-3 (GB/T 32905-2016) SM3 compression Boolean circuits strictly over {AND, XOR, XNOR} (zero NOT gates, zero dead gates), covering both fixed-IV (512-in) and variable-IV (768-in) variants: 102,975 gates (18,440 ANDs, 0 NOT), fused Maj/Ch Brent-Kung (AD=1,091), and fused Maj/Ch Sklansky (AD=771, GD=1,779; 12.05 AD/round). No claim of proven global lower-bound optimality is made.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SM3",
+    "ISO/IEC 10118-3",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC"
+  ],
+  "version": "1.0.0"
+}
